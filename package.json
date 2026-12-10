@@ -1,0 +1,12 @@
+{
+    "name": "gestaopsicossocial",
+    "version": "1.0.0",
+    "description": "Sistema CRUD de atendimento psicossocial",
+    "main": "servicos.js",
+    "scripts": {
+        "start": "node servicos.js"
+    },
+    "dependencies": {
+        "readline-sync": "^1.4.10"
+    }
+}

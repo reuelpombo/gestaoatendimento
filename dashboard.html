@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <!-- TÍTULO DO SISTEMA -->
+    <h2>Gestão de Atendimento Psicossocial</h2>
+    <p>Bem-vinda ao sistema!</p>
+
+    <hr>
+
+    <!-- FORMULÁRIO DE LANÇAMENTO -->
+    <h3>Lançamento de atendimento</h3>
+
+    <input id="paciente" placeholder="Nome fictício do paciente"><br>
+    <input id="psicologa" placeholder="Nome da psicóloga"><br>
+    <input id="crp" placeholder="CRP"><br>
+    <input id="servico" placeholder="Serviço realizado"><br>
+    <input id="duracao" type="number" placeholder="Duração em minutos"><br>
+    <input id="valor" type="number" placeholder="Valor"><br>
+
+    <!-- MODALIDADE DO ATENDIMENTO -->
+    <select id="modalidade">
+        <option value="Presencial">Presencial</option>
+        <option value="Online">Online</option>
+    </select>
+
+    <br>
+
+    <!-- BOTÕES DE CADASTRO E LIMPEZA -->
+    <button onclick="cadastrar()">Cadastrar e gerar nota</button>
+    <button onclick="limpar()">Limpar</button>
+
+    <hr>
+
+    <!-- NOTA DE SERVIÇO -->
+    <h3>Nota de atendimento</h3>
+
+    <pre id="nota"></pre>
+
+    <button onclick="imprimir()">Imprimir nota</button>
+
+    <hr>
+
+    <!-- TABELA DE ATENDIMENTOS -->
+    <h3>Atendimentos realizados</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Paciente</th>
+                <th>Psicóloga</th>
+                <th>CRP</th>
+                <th>Serviço</th>
+                <th>Duração (min)</th>
+                <th>Valor</th>
+                <th>Modalidade</th>
+                <th>Data</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <!-- REGISTROS GERADOS PELO JAVASCRIPT -->
+        <tbody id="lista"></tbody>
+    </table>
+
+    <hr>
+
+    <!-- RESUMO FINANCEIRO -->
+    <h3>Resumo financeiro</h3>
+
+    <p>Quantidade de atendimentos: <span id="quantidade">0</span></p>
+    <p>Faturamento total: <span id="total">R$ 0,00</span></p>
+
+    <hr>
+
+    <!-- BOTÃO DE SAÍDA -->
+    <button onclick="sair()">Sair</button>
+
+    <!-- CONEXÃO COM JAVASCRIPT -->
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
